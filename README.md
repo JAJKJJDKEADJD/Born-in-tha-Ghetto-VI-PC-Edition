@@ -9,4 +9,4 @@ Current development progress:
 - Concept Art = DONE 
 - First Playable Neighborhood = In Progress
 - First Playable Character = NOT STARTED YET
-- First Weapon Model = Not Started Yet
+- First Weapon Model = NOT STARTED YET
